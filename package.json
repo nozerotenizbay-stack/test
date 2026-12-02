@@ -1,0 +1,10 @@
+{
+  "name": "test-repo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Тестовый репозиторий для проверки git",
+  "main": "hello.js",
+  "scripts": {
+    "start": "node hello.js"
+  }
+}
