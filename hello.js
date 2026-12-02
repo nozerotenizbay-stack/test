@@ -1,6 +1,6 @@
-function greet(name) {
-  return `Привет, ${name}!`
-}
+const { greet, shout } = require('./greeting')
 
 const name = process.argv[2] ?? 'мир'
-console.log(greet(name))
+const isShout = process.argv.includes('--shout')
+
+console.log(isShout ? shout(name) : greet(name))
